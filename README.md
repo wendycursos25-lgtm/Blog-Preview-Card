@@ -26,7 +26,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here]
+- Solution URL: [Add solution URL here](https://github.com/wendycursos25-lgtm/Blog-Preview-Card)
 - Live Site URL: [Add live site URL here](https://wendycursos25-lgtm.github.io/Blog-Preview-Card/)
 
 ## My process
